@@ -1,0 +1,47 @@
+﻿【1】每個商品的總庫存價值（前10筆，依價值由高到低）
+ Product_ID   Product_Name  Stock_Quantity  Unit_Price  Inventory_Value
+87-698-0944         Banana              56       98.43          5512.08
+48-957-8596         Banana              95       53.82          5112.90
+10-378-9729        Cabbage              69       66.55          4591.95
+68-734-1585   Greek Yogurt              62       51.17          3172.54
+20-225-3930      White Tea              99       25.00          2475.00
+79-136-9840     Herbal Tea              77       30.00          2310.00
+86-482-6451      White Tea              91       25.00          2275.00
+57-394-4703      White Tea              81       25.00          2025.00
+11-155-7826 Arabica Coffee              98       20.00          1960.00
+76-954-1442 Arabica Coffee              97       20.00          1940.00
+
+依商品名稱彙總的庫存價值（前10）
+Product_Name
+Arabica Coffee    17236.00
+White Tea         14851.75
+Banana            12426.01
+Tuna              10836.00
+Salmon             9075.00
+Herbal Tea         8818.00
+Anchovies          8160.00
+Halibut            7840.00
+Black Coffee       7789.30
+Haddock            7191.00
+Name: Inventory_Value, dtype: float64
+
+全部庫存總價值：$332,654.71
+
+【2】單筆最暢銷商品
+Product_ID          51-469-4611
+Product_Name    Long Grain Rice
+Sales_Volume                100
+
+依商品名稱彙總的銷量 Top 5
+Product_Name
+Bread Flour       1002
+Pomegranate        972
+Cauliflower        911
+Haddock            892
+Arabica Coffee     874
+Name: Sales_Volume, dtype: int64
+最暢銷（名稱彙總）：Bread Flour，銷量 1002
+
+【3】收入
+原價總收入：$344,269.34
+9折後總收入：$309,842.41

@@ -1,3 +1,9 @@
+import sys, io
+from contextlib import redirect_stdout
+
+buffer = io.StringIO()
+_ctx = redirect_stdout(buffer)
+_ctx.__enter__()
 import pandas as pd
 
 # 讀取資料
@@ -40,3 +46,10 @@ df["Revenue_90off"] = df["Revenue"] * 0.9
 print("\n【3】收入")
 print(f"原價總收入：${df['Revenue'].sum():,.2f}")
 print(f"9折後總收入：${df['Revenue_90off'].sum():,.2f}")
+_ctx.__exit__(None, None, None)
+text = buffer.getvalue()
+
+with open("1208HW.txt", "w", encoding="utf-8-sig") as f:
+    f.write(text)
+
+print(text)  # 終端機也顯示一份
